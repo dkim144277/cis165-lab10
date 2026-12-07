@@ -1,0 +1,1 @@
+I didn't use AI. I used the course material to create for loops, define an array, and iterate through an array and comparing indexes to a stored variable. I checked for none, multiple, and all matches with my tests as well as randomization. I think I have a good grasp on the basics of arrays now.
